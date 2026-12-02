@@ -190,14 +190,6 @@
                 <span class="tool-item-name">1026过验证</span>
                 <span class="tool-item-meta" id="meta-shendun">最新</span>
             </button>
-            <button class="tool-item" data-tool="changeid" type="button">
-                <span class="tool-item-name">1026修改ID工具</span>
-                <span class="tool-item-meta" id="meta-changeid">最新</span>
-            </button>
-            <button class="tool-item" data-tool="fangfeng" type="button">
-                <span class="tool-item-name">1026游戏清理+查举报</span>
-                <span class="tool-item-meta" id="meta-fangfeng">最新</span>
-            </button>
         </nav>
 
         
@@ -258,42 +250,6 @@
 
                 
                 <div class="entries" id="list-shendun"></div>
-            </section>
-
-            
-            <section class="panel" id="panel-changeid">
-                <div class="panel-head">
-                    <div>
-                        <h2>1026修改ID工具 <span class="ver-tag" id="latest-changeid">最新</span></h2>
-                    </div>
-                    <div class="panel-actions">
-                        <a href="https://wwaoj.lanzoul.com/iNxQz46rk17g" target="_blank" rel="noopener" class="btn btn-ghost btn-small">卡密</a>
-                        <a href="https://wwaoj.lanzoul.com/b0188lmbad" class="icon-dl" aria-label="下载" title="下载">
-                            <svg viewBox="0 0 24 24"><path d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                
-                <div class="entries" id="list-changeid"></div>
-            </section>
-
-            
-            <section class="panel" id="panel-fangfeng">
-                <div class="panel-head">
-                    <div>
-                        <h2>1026游戏清理+查举报 <span class="ver-tag" id="latest-fangfeng">最新</span></h2>
-                    </div>
-                    <div class="panel-actions">
-                        <a href="https://wwaoj.lanzoul.com/iNxQz46rk17g" target="_blank" rel="noopener" class="btn btn-ghost btn-small">卡密</a>
-                        <a href="https://wwaoj.lanzoul.com/b0188lmbad" class="icon-dl" aria-label="下载" title="下载">
-                            <svg viewBox="0 0 24 24"><path d="M19.5 13.5 12 21m0 0-7.5-7.5M12 21V3"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                
-                <div class="entries" id="list-fangfeng"></div>
             </section>
 
         </main>
@@ -456,9 +412,7 @@
         [
             ["onekey", "changelog.json"],
             ["touping", "touping.json"],
-            ["shendun", "shendun.json"],
-            ["changeid", "changeid.json"],
-            ["fangfeng", "fangfeng.json"]
+            ["shendun", "shendun.json"]
         ].forEach(function (pair) {
             var tid = pair[0], file = pair[1];
             var listEl = document.getElementById("list-" + tid);
