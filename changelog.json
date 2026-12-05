@@ -1,5 +1,13 @@
 [
     {
+        "version": "v4.0.7",
+        "dateTime": "2026.12.06 03:10:31",
+        "changes": [
+            "修复了已知的问题并优化了程序本体体积。"
+        ],
+        "downloadLink": ""
+    },
+    {
         "version": "v4.0.6",
         "dateTime": "2026.12.05 04:26:28",
         "changes": [
